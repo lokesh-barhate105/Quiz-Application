@@ -1,0 +1,64 @@
+/* ============================================================
+   QuizPlatform — Global Styles
+   ============================================================ */
+
+/* Smooth theme transitions */
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main, .container { flex: 1; }
+
+/* Navbar brand */
+.navbar-brand { letter-spacing: 0.5px; }
+
+/* Cards */
+.card { border-radius: 12px; }
+
+/* Quiz timer */
+#quizTimer {
+    font-size: 1.4rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+#quizTimer.text-danger { animation: pulse 1s infinite; }
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0.5; }
+}
+
+/* Option buttons in quiz */
+.option-btn {
+    text-align: left;
+    transition: all 0.15s ease;
+}
+.option-btn:hover  { transform: translateX(4px); }
+.option-btn.selected { border-width: 2px; }
+
+/* Correct / wrong answer highlight on review */
+.answer-correct { background-color: rgba(25, 135, 84, 0.12) !important; }
+.answer-wrong   { background-color: rgba(220, 53, 69, 0.12) !important; }
+
+/* Progress bar animation */
+.progress-bar { transition: width 0.6s ease; }
+
+/* Leaderboard rank badges */
+.rank-1 { background: gold;   color: #333; }
+.rank-2 { background: silver; color: #333; }
+.rank-3 { background: #cd7f32; color: #fff; }
+
+/* Hint button shake animation */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25%       { transform: translateX(-4px); }
+    75%       { transform: translateX(4px); }
+}
+.shake { animation: shake 0.3s ease; }
+
+/* Dark mode tweaks */
+[data-bs-theme="dark"] .card { border-color: rgba(255,255,255,0.08); }
+[data-bs-theme="dark"] .table { --bs-table-bg: transparent; }

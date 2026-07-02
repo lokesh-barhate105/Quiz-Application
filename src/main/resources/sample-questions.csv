@@ -1,0 +1,11 @@
+quiz_id,category_id,type,text,option_a,option_b,option_c,option_d,correct_option,difficulty,explanation
+1,5,mcq,What does JVM stand for?,Java Virtual Machine,Java Variable Method,Java Verified Module,Java Version Manager,A,1,JVM stands for Java Virtual Machine — it runs Java bytecode on any platform.
+1,5,mcq,Which keyword is used to inherit a class in Java?,extends,implements,inherits,super,A,1,The 'extends' keyword is used for class inheritance in Java.
+1,5,mcq,What is the default value of an int in Java?,0,null,-1,undefined,A,1,Primitive int fields default to 0 in Java.
+1,5,true_false,Java is a platform-independent language.,,,,true,1,Java compiles to bytecode which runs on any JVM regardless of OS.
+1,5,true_false,An interface can have a constructor in Java.,,,,false,2,Interfaces cannot have constructors — they cannot be instantiated directly.
+1,5,fill_blank,The process of converting an object into a byte stream is called ___.,,,,Serialization,2,Serialization converts objects to byte streams for storage or transmission.
+1,2,mcq,What is the result of 2 to the power of 10?,1024,512,2048,256,A,1,2^10 = 1024.
+1,2,mcq,What is the value of pi to 2 decimal places?,3.14,3.41,3.12,3.16,A,1,Pi ≈ 3.14159...
+1,2,true_false,A prime number has exactly two distinct factors.,,,,true,1,A prime number is divisible only by 1 and itself.
+1,2,fill_blank,The square root of 144 is ___.,,,,12,1,12 × 12 = 144.
